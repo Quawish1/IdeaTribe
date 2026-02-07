@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@import "@xyflow/react/dist/style.css";
+
+
+
+.box{
+  
+  background: linear-gradient(to bottom, #000000, #000063);
+}
+.box1{
+  /* height: 300px;
+  width: 300px; */
+  background: linear-gradient(to bottom,  #000063, #000000);
+}
+
+.intro {
+  background-image: linear-gradient(
+      to bottom,
+      rgba(0,0,0,1) 0%,     
+      rgba(0,0,0,0) 40%,     
+      rgba(0,0,0,0) 60%,      
+      rgba(0,0,0,1) 100%  
+    ),
+    url("/wire.jpg");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.bulb {
+    background-image:
+     linear-gradient(
+      to bottom,
+      rgba(0,0,0,1) 0%,     
+      rgba(0,0,0,0) 40%,     
+      rgba(0,0,0,0) 60%,      
+      rgba(0,0,0,1) 100%  
+    ),
+    url("/bulb.jpg");
+  background-repeat: no-repeat;
+  background-position-y: 70%;
+  background-size: cover;
+  background-attachment: fixed;
+
+}
+
+
