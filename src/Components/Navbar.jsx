@@ -46,7 +46,7 @@ const Navbar = () => {
 
             </div>
             <header className="border-t-2 border-b-2 border-[#323539] sticky top-0 w-full z-50 bg-black backdrop-blur text-white">
-                <nav className="max-w-6xl mx-auto px-5 py-4 flex items-center lg:justify-center">
+                <nav className="max-w-6xl mx-auto px-5 py-4 flex items-center md:justify-center">
                     <ul className="hidden md:flex gap-10">
                         {menu.map((item, index) => (
                             <li key={index} className="relative font-bold text-[15px] group">
