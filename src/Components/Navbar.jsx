@@ -26,7 +26,7 @@ const Navbar = () => {
     };
     return (
         <>
-            <div className="relative flex items-center py-5">
+            <div className="max-w-5xl mx-auto relative flex items-center py-5">
 
                 <img
                     src="/logo.png"

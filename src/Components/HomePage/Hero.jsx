@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const Hero = () => {
   return (
     <>
-      <section className="box rounded-b-[90px] py-20 min-h-screen text-white flex items-center">
+      <section className="box rounded-b-[90px] py-20 text-white flex items-center">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-7 items-center">
 
           <div className="flex flex-col items-center md:items-end p-4">
